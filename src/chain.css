@@ -40,8 +40,9 @@
 .chain-retry {
   margin-inline-start: 6px;
 }
+.chain-results:focus,
 .chain-results:focus-visible {
-  outline-offset: -2px;
+  outline: none;
 }
 .chain-label {
   position: absolute;

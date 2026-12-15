@@ -296,7 +296,7 @@ footer { padding: 20px 0 32px; }
 .explorer .density { width: 34px; padding: 0; color: var(--sub); }
 .explorer .density[aria-pressed='true'] { color: var(--accent); }
 .scroll { overflow: auto; overscroll-behavior-x: contain; }
-.scroll:focus-visible { outline-offset: -1px; }
+.scroll:focus, .scroll:focus-visible, #market:focus, #analysis:focus { outline: none; }
 .explorer .scroll { max-height: clamp(350px, 70svh, 700px); scroll-padding-top: 42px; }
 table { border-spacing: 0; width: 100%; white-space: nowrap; text-align: right; }
 th, td { border-top: 1px solid var(--line); padding: 0 12px; }
