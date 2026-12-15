@@ -12,27 +12,27 @@ const cases = {
   breadth: {
     label: 'Breadth', image: overview, action: 'Compare 7D returns',
     question: 'Did one token carry the week?',
-    finding: '44 of 60 tokens beat SOL. Even without STAR, the equal-weight basket returned +11.20% versus +7.03% for SOL. The lead survived its most influential omission.',
+    finding: '37 of 60 tokens beat SOL. Even without STAR, the equal-weight basket returned -7.10% versus -8.53% for SOL. The lead survived its most influential omission.',
   },
   history: {
     label: 'History', image: history, action: 'Inspect 90D history', analyst: true,
     question: 'Can outperformance still mean a loss?',
-    finding: 'Over 90 days the reserve-weighted basket lost 40.37%, but SOL lost 43.69%. Compare consecutive windows at the same UTC close. The Raydium check covers a separate 24 hours.',
+    finding: 'Over 90 days the reserve-weighted basket lost 38.29%, while SOL lost 42.35% (+4.06 pp). Compare consecutive windows at the same UTC close. The Raydium check covers a separate 24 hours.',
   },
   discover: {
     label: 'Discover', image: discovery, action: 'Explore pools', analyst: true,
     question: 'Which pools deserve a closer look?',
-    finding: 'The $500K liquidity filter surfaced two tracked Raydium pools, USELESS/SOL and ACT/SOL. Discovery goes beyond the basket. A tracked match uses the mint, not just the ticker.',
+    finding: 'The $500K liquidity filter surfaced tracked pools across Raydium and Meteora — ACT/SOL, TRUMP/USDC and USELESS/SOL. Discovery goes beyond the basket. A tracked match uses the mint, not just the ticker.',
   },
   pool: {
     label: 'Onchain', image: pool, action: 'Inspect Jupiter', analyst: true,
     question: 'Is the global price a Solana execution price?',
-    finding: 'JUP’s global price was $0.1942 and the top pool quoted $0.1948 at a different instant. Compare candles, top addresses and 100 sampled swaps. This is not an executable spread.',
+    finding: 'JUP’s global price and Solana DEX pool quoted $0.1819 (-0.02% gap at separate instants), backed by $3.05M in Solana token reserves. Compare 4H candles, top addresses and 100 sampled swaps. This is not an executable spread.',
   },
   report: {
     label: 'Studio', image: report, action: 'Open Research Studio',
     question: 'What could a writer publish?',
-    finding: 'Six of fourteen DeFi tokens beat SOL over 30 days. This card preserves its original close and source. In Studio, choose a daily recap, weekly note or thread for your current selection.',
+    finding: 'Two of fourteen DeFi tokens beat SOL over 30 days (-24.38% reserve-weighted vs -20.49% for SOL). This card preserves its original close and source. In Studio, choose a daily recap, weekly note or thread for your current selection.',
   },
 }
 
@@ -50,7 +50,7 @@ export default function ResearchGuide({ initial, available, pro, hasJupiter, has
         ))}
       </div>
       <article aria-live="polite">
-        <small>Historical example · 12 Dec 2026 · Not live</small>
+        <small>Historical example · 15 Dec 2026 · Not live</small>
         <h3>{example.question}</h3>
         <p>{example.finding}</p>
       </article>

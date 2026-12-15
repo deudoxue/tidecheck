@@ -39,11 +39,13 @@ dialog:has(.research-guide) {
   gap: 3px;
 }
 .research-guide img {
-  width: 100%;
+  width: auto;
+  max-width: 100%;
+  height: auto;
   max-height: 45dvh;
   object-fit: contain;
-  background: #0b0e14;
+  border: 1px solid var(--line);
   border-radius: 8px;
   display: block;
-  margin-bottom: 10px;
+  margin: 0 auto 10px;
 }
