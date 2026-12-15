@@ -1,0 +1,80 @@
+.tc-command-tools {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.tc-command-tools .tc-launch {
+  width: auto;
+  padding: 0 8px 0 10px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--bg);
+  margin-right: 8px;
+  font-size: 13px;
+  font-weight: 450;
+}
+.tc-launch kbd {
+  white-space: nowrap;
+  margin-left: 18px;
+  padding: 2px 5px;
+  background: var(--raised);
+  border-radius: 4px;
+  font: inherit;
+  font-size: 11px;
+}
+.tc-bell {
+  position: relative;
+}
+.tc-bell i {
+  position: absolute;
+  top: 3px;
+  right: 3px;
+  color: var(--benchmark);
+  box-shadow: 0 0 0 2px var(--panel);
+}
+.tc-dialog .tc-loading {
+  padding: 24px;
+  color: var(--sub);
+}
+.tc-updates {
+  position: fixed;
+  bottom: max(16px, env(safe-area-inset-bottom));
+  right: 16px;
+  z-index: 20;
+  max-width: calc(100vw - 32px);
+}
+.tc-toast {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 10px 12px 16px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  box-shadow: 0 10px 30px #0003;
+}
+.tc-toast > svg {
+  color: var(--benchmark);
+}
+.tc-toast button:first-of-type {
+  display: grid;
+  text-align: left;
+  overflow-wrap: anywhere;
+  gap: 4px;
+  font-size: 13px;
+}
+.tc-toast span {
+  font-size: 12px;
+  color: var(--sub);
+}
+@media (max-width: 1120px) {
+  .tc-command-tools { gap: 2px; }
+  .tc-command-tools .tc-launch {
+    width: 36px;
+    margin: 0;
+    background: transparent;
+    padding: 0;
+    border: none;
+  }
+  .tc-launch :is(kbd,span) { display: none; }
+}

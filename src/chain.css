@@ -1,0 +1,367 @@
+.chain-discovery,
+.chain-flow {
+  color: var(--sub);
+  font-size: 12px;
+  line-height: 1.5;
+  --chain-gap: 20px;
+}
+.chain-head,
+.chain-end {
+  padding: 15px var(--chain-gap);
+  flex-wrap: wrap;
+}
+.chain-head .controls,
+.chain-end .controls {
+  flex-wrap: wrap;
+  color: var(--ink);
+}
+.chain-head h2,
+.chain-flow h3 {
+  color: var(--ink);
+}
+.chain-head p {
+  margin-top: 3px;
+  color: var(--muted);
+}
+.chain-error {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 24px 10px;
+  text-align: center;
+}
+.chain-error button,
+.chain-retry {
+  color: var(--accent);
+  min-height: 30px;
+}
+.chain-retry {
+  margin-inline-start: 6px;
+}
+.chain-results:focus-visible {
+  outline-offset: -2px;
+}
+.chain-label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+.chain-age {
+  font-size: 11px;
+}
+.chain-age summary {
+  cursor: pointer;
+  font-size: 12px;
+  color: var(--sub);
+  padding-block: 3px;
+}
+.chain-age summary:is(:hover, :focus-visible),
+.chain-age[open] summary {
+  color: var(--accent);
+}
+.chain-pools {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.chain-row {
+  display: grid;
+  align-items: center;
+  grid-template-columns: minmax(190px, 2.3fr) .6fr repeat(4, minmax(104px, 1fr)) minmax(120px, 1.15fr);
+  gap: 12px;
+  padding: 10px var(--chain-gap);
+  border-top: 1px solid var(--line);
+  font-size: 13px;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+.chain-pools .chain-row:is(:hover, :focus-within) {
+  background: var(--raised);
+}
+.chain-row > :first-child {
+  text-align: left;
+}
+.chain-columns {
+  background: var(--bg);
+  font-weight: 540;
+  font-size: 12px;
+  color: var(--muted);
+}
+.chain-pair {
+  min-width: 0;
+}
+.chain-pair a {
+  max-width: 100%;
+  color: var(--ink);
+  text-decoration: none;
+  font-weight: 610;
+  gap: 5px;
+}
+.chain-pair a:hover,
+.chain-pair a:focus-visible {
+  color: var(--accent);
+  text-decoration: underline;
+}
+.chain-pair bdi {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.chain-pair > div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 12px;
+  color: var(--muted);
+}
+.chain-pair button {
+  color: var(--accent);
+  gap: 0;
+  padding: 2px 0;
+}
+.chain-pair button:is(:hover, :focus-visible),
+.chain-grid a:is(:hover, :focus-visible) {
+  text-decoration: underline;
+}
+.chain-pair svg,
+.chain-flow a svg {
+  width: 13px;
+  height: 13px;
+}
+.chain-counts {
+  font-size: 12px;
+}
+.chain-ratio {
+  height: 4px;
+  border-radius: 4px;
+  overflow: hidden;
+  background: var(--red);
+  margin-top: 5px;
+}
+.chain-ratio > div {
+  height: 100%;
+  background: var(--green);
+}
+.chain-supply {
+  background: var(--grid);
+}
+.chain-supply > div {
+  background: var(--accent);
+}
+.chain-end {
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+}
+.chain-end .secondary {
+  padding-inline: 9px;
+  height: 32px;
+}
+.chain-flow {
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+  container-type: inline-size;
+}
+.chain-flow .between {
+  flex-wrap: wrap;
+  gap: 3px 8px;
+}
+.chain-flow h3 {
+  font-size: 14px;
+  letter-spacing: -.2px;
+}
+.chain-flow h4 {
+  margin: 0 0 4px;
+  font-size: 13px;
+  font-weight: 560;
+}
+.chain-flow .chain-quote {
+  background: var(--raised);
+  padding: 8px 11px;
+  border-radius: 7px;
+  margin: 10px 0 14px;
+  color: var(--sub);
+}
+.chain-quote > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.chain-quote svg {
+  color: var(--accent);
+}
+.chain-quote strong {
+  color: var(--ink);
+  font-size: 13px;
+}
+.chain-grid {
+  display: grid;
+  gap: 10px;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+  color: var(--ink);
+}
+.chain-grid > div {
+  padding: 12px 14px 8px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+.chain-stat {
+  margin-top: 9px;
+  color: var(--sub);
+}
+.chain-stat b {
+  font-weight: 560;
+}
+.chain-sample {
+  margin-top: 9px;
+  color: var(--muted);
+}
+.chain-grid strong {
+  font-weight: 600;
+  font-size: 18px;
+  letter-spacing: -.3px;
+}
+.chain-grid :is(p, small) {
+  font-size: 12px;
+  color: var(--muted);
+  font-weight: 450;
+  letter-spacing: 0;
+}
+.chain-grid p {
+  margin-top: 6px;
+}
+.chain-grid summary {
+  cursor: pointer;
+  color: var(--accent);
+  padding-block: 8px;
+  margin-top: 8px;
+  border-top: 1px solid var(--line);
+}
+.chain-grid details .between {
+  border-top: 1px solid var(--line);
+  padding-block: 4px;
+}
+.chain-grid a {
+  text-decoration: none;
+  gap: 4px;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .chain-pools .chain-row {
+    transition: background-color .14s;
+  }
+  .chain-ratio > div {
+    transition: width .3s ease-out;
+  }
+  .chain-pair button svg {
+    transition: transform .14s;
+  }
+  .chain-pair button:is(:hover, :focus-visible) svg {
+    transform: translateX(2px);
+  }
+  @keyframes chain-appear {
+    from { opacity: .25; }
+  }
+  .chain-grid,
+  .chain-pools,
+  .chain-grid details[open] .between {
+    animation: chain-appear .18s ease-out;
+  }
+}
+@container (max-width: 530px) {
+  .chain-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .chain-quote > span:last-child {
+    width: 100%;
+    justify-content: space-between;
+  }
+  .chain-grid a {
+    min-height: 32px;
+  }
+}
+@media (max-width: 970px) {
+  .chain-discovery {
+    --chain-gap: 14px;
+  }
+  .chain-columns {
+    display: none;
+  }
+  .chain-pools {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .chain-pools .chain-row {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+    text-align: left;
+    font-size: 12px;
+  }
+  .chain-row:nth-child(even) {
+    border-left: 1px solid var(--line);
+  }
+  .chain-pair {
+    grid-column: 1 / -1;
+    font-size: 14px;
+  }
+  .chain-label {
+    position: static;
+    display: block;
+    width: auto;
+    height: auto;
+    overflow: visible;
+    clip-path: none;
+    color: var(--muted);
+    font-size: 11px;
+    white-space: nowrap;
+  }
+  .chain-counts .between {
+    gap: 3px;
+    flex-wrap: wrap;
+  }
+}
+@media (max-width: 740px) {
+  .chain-pools {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .chain-row:nth-child(even) {
+    border-left: 0;
+  }
+  .chain-pools .chain-row {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.2fr);
+    gap: 10px 6px;
+  }
+  .chain-label {
+    white-space: normal;
+  }
+  .chain-pair bdi {
+    white-space: normal;
+  }
+  .chain-pair a,
+  .chain-pair button,
+  .chain-age summary,
+  .chain-end .secondary,
+  .chain-head .select {
+    min-height: 40px;
+  }
+  .chain-end .secondary {
+    min-width: 44px;
+  }
+  .chain-head .controls,
+  .chain-end .controls {
+    width: 100%;
+    gap: 6px;
+    justify-content: space-between;
+  }
+  .chain-head .select {
+    flex: auto;
+    justify-content: space-between;
+    font-size: 12px;
+    gap: 3px;
+    padding-inline: 8px;
+  }
+}

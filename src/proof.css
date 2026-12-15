@@ -1,0 +1,37 @@
+.rally-study {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  align-items:center;
+  border-block:1px solid var(--line);
+  padding:20px 0;
+  gap:18px 30px;
+  margin-top:16px;
+}
+.rally-study h3,.proof-dialog h3 {margin:0;font-size:15px;letter-spacing:-.2px}
+.rally-score {display:block;font-size:36px;letter-spacing:-1px;margin:6px 0;font-weight:610;color:var(--ink)}
+.rally-score small {font-size:15px;letter-spacing:0}
+.rally-study p,.proof-dialog p {font-size:13px;color:var(--sub);margin:7px 0}
+.rally-parts {display:grid;gap:14px;color:var(--sub);font-size:13px}
+.rally-parts>div {display:grid;grid-template-columns:152px 1fr 54px;align-items:center;gap:12px}
+.rally-parts i {width:100%;height:6px;display:block;border-radius:4px;background:var(--grid)}
+.rally-parts i i {background:var(--accent)}
+.rally-parts b {text-align:right;font-weight:550;color:var(--ink)}
+.proof-tools {display:flex;align-items:center;flex-wrap:wrap;gap:0 18px;margin-top:4px}
+.proof-tools>button {font-size:12px;gap:5px;min-height:32px;color:var(--accent)}
+.proof-tools>button+button {color:var(--sub)}
+.proof-tools>button:hover {text-decoration:underline}
+.proof-tools>button svg {width:14px;height:14px}
+.proof-dialog {width:min(700px,96vw);overflow-wrap:anywhere;text-align:left}
+.proof-dialog ol {padding-left:20px;font-size:13px;color:var(--sub);line-height:1.6}
+.proof-dialog li {margin:10px 0;padding-left:6px}
+.proof-dialog li::marker {color:var(--accent)}
+.proof-dialog a {color:var(--accent)}
+.proof-dialog .scroll {max-height:38vh}
+.proof-dialog table {margin:0;width:max(100%,530px);font-size:12px}
+.proof-dialog td,.proof-dialog th {white-space:nowrap}
+.proof-dialog thead {position:sticky;top:0;background:var(--raised);z-index:2}
+@media(max-width:780px){
+  .rally-study {grid-template-columns:minmax(0,1fr)}
+  .rally-parts>div {grid-template-columns:132px 1fr 46px;font-size:12px;gap:5px}
+  .proof-tools>button {min-height:44px}
+}

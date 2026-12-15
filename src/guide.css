@@ -1,0 +1,49 @@
+dialog:has(.research-guide) {
+  width: min(860px, 94vw);
+}
+.research-guide {
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--sub);
+}
+.research-guide [role='group'] {
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+  padding: 6px 0 18px;
+}
+.research-guide [aria-pressed] {
+  padding: 5px 10px;
+  border-radius: 6px;
+}
+.research-guide [aria-pressed='true'] {
+  color: var(--accent);
+  background: var(--raised);
+}
+.research-guide small,
+.research-guide .between {
+  color: var(--muted);
+  font-size: 12px;
+}
+.research-guide h3 {
+  margin: 4px 0;
+  font-size: 16px;
+  color: var(--ink);
+}
+.research-guide .between {
+  margin: 12px 0;
+  flex-wrap: wrap;
+}
+.research-guide a {
+  color: var(--accent);
+  gap: 3px;
+}
+.research-guide img {
+  width: 100%;
+  max-height: 45dvh;
+  object-fit: contain;
+  background: #0b0e14;
+  border-radius: 8px;
+  display: block;
+  margin-bottom: 10px;
+}

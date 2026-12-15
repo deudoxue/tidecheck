@@ -1,0 +1,44 @@
+.context-panel {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+  gap: 12px;
+  margin: 14px 0;
+}
+.context-panel article {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 9px;
+  min-width: 0;
+  padding: clamp(14px, 2vw, 20px);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--bg);
+  overflow-wrap: anywhere;
+}
+.context-panel h3 {
+  font-size: 15px;
+  color: var(--ink);
+}
+.context-panel article p,
+.context-panel summary {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--sub);
+}
+.context-panel summary {
+  cursor: pointer;
+  color: var(--accent);
+}
+.context-panel article details p {
+  margin-top: 6px;
+}
+.context-panel small {
+  margin-top: auto;
+  color: var(--muted);
+  line-height: 1.5;
+}
+.context-panel small[data-warning] strong {
+  color: var(--benchmark);
+}

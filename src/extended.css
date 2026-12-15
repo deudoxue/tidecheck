@@ -1,0 +1,116 @@
+.chain-discovery .discovery-switch button {
+  width: auto;
+  padding-inline: 10px;
+}
+.extended-basket {
+  border-top: 1px solid var(--line);
+}
+.extended-summary {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 12px;
+  background: var(--bg);
+  margin: 0;
+  padding: 14px var(--chain-gap);
+}
+.extended-summary > div {
+  display: grid;
+  gap: 4px;
+  padding: 0;
+  border: 0;
+}
+.extended-summary dt,
+.extended-basket .chain-row small {
+  color: var(--muted);
+}
+.extended-summary dd {
+  color: var(--ink);
+  font-size: 18px;
+  text-align: left;
+  text-wrap: balance;
+  font-weight: 610;
+  letter-spacing: -.35px;
+}
+.extended-summary .green { color: var(--green); }
+.extended-summary .red { color: var(--red); }
+.extended-status,
+.extended-note {
+  padding-inline: var(--chain-gap);
+  margin-block: 10px;
+}
+.extended-note summary {
+  cursor: pointer;
+  width: fit-content;
+  color: var(--accent);
+  padding-block: 3px;
+}
+.extended-note p {
+  margin-block: 6px;
+  max-width: 98ch;
+}
+.extended-mints {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  margin-block: 10px;
+  max-height: 190px;
+  overflow: auto;
+  align-items: center;
+  padding: 4px;
+}
+.extended-basket a {
+  gap: 3px;
+}
+.extended-basket a svg {
+  width: 12px;
+  height: 12px;
+}
+.extended-basket .chain-pair > div {
+  flex-wrap: wrap;
+  row-gap: 0;
+}
+.extended-basket .chain-row small {
+  display: block;
+  font-size: 11px;
+}
+.extended-basket .badge {
+  margin-inline-start: 5px;
+  vertical-align: top;
+  color: var(--accent);
+}
+@media (max-width: 740px) {
+  .chain-discovery .discovery-switch {
+    height: 46px;
+  }
+  .extended-basket .chain-head .select {
+    max-width: 100%;
+    white-space: normal;
+    height: auto;
+  }
+  .extended-summary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .extended-summary dd {
+    font-size: 16px;
+  }
+  .extended-summary > div:last-child {
+    grid-column: 1 / -1;
+    display: flex;
+    align-items: center;
+    padding-top: 8px;
+    border-top: 1px solid var(--line);
+  }
+  .extended-note summary,
+  .extended-note .select,
+  .extended-basket a {
+    min-height: 40px;
+  }
+  .extended-note summary { padding-block: 10px; }
+  .extended-note .select {
+    max-width: 100%;
+    font-size: 12px;
+    white-space: normal;
+    height: auto;
+    padding: 6px;
+  }
+}

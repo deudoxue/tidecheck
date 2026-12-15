@@ -1,0 +1,15 @@
+.git/
+node_modules/
+dist/
+.env*
+.submission/
+.vercel/
+.DS_Store
+*.mp4
+*.key
+*.pem
+screenshots/
+test/
+e2e/
+test-results/
+playwright-report/

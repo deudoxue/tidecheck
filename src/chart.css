@@ -1,0 +1,331 @@
+.tc-chart {
+  --compare1: var(--green);
+  --compare2: #c49aff;
+  --compare3: #ff86ad;
+  position: relative;
+  min-width: 0;
+  max-width: 100%;
+  container-type: inline-size;
+}
+.light .tc-chart {
+  --compare2: #773bba;
+  --compare3: #bb2461;
+}
+.tc-head,
+.tc-tools,
+.tc-tags,
+.tc-caption {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.tc-head {
+  gap: 3px 14px;
+  justify-content: space-between;
+  margin: 9px 0 6px;
+}
+.tc-head .legend {
+  gap: 0 18px;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.tc-head .legend button {
+  min-height: 30px;
+  color: var(--sub);
+}
+.tc-head .legend button[aria-pressed='false'] {
+  color: var(--muted);
+}
+.tc-head .legend button[aria-pressed='false'] i {
+  background: transparent;
+  border: 1px solid currentColor;
+}
+.tc-head .legend .lucide {
+  color: var(--muted);
+  width: 14px;
+}
+.tc-tools { gap: 1px; }
+.tc-tools .icon { width: 30px; height: 30px; }
+.tc-tools .tc-download { margin-left: 6px; }
+.tc-tools .tc-download::before {
+  content: '';
+  position: absolute;
+  left: -4px;
+  height: 16px;
+  border-left: 1px solid var(--line);
+}
+.tc-add {
+  gap: 5px;
+  color: var(--sub);
+  font-size: 12px;
+  margin-right: 4px;
+  height: 30px;
+  border-radius: 6px;
+  border: 1px solid var(--line);
+  padding: 0 8px;
+}
+.tc-download {
+  display: grid;
+  place-items: center;
+  position: relative;
+}
+.tc-download select {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+}
+.tc-download:hover,
+.tc-add:hover {
+  background: var(--raised);
+  color: var(--ink);
+}
+.tc-tags {
+  gap: 5px;
+  margin-bottom: 6px;
+}
+.tc-tags button {
+  gap: 5px;
+  padding: 5px 7px;
+  border-radius: 5px;
+  background: var(--raised);
+  border: 1px solid transparent;
+  font-size: 12px;
+}
+.tc-tags button:is(:hover, :focus-visible) {
+  border-color: currentColor;
+}
+.tc-tags .lucide {
+  width: 13px;
+  height: 13px;
+}
+.tc-chart .chart {
+  height: clamp(208px, 25vh, 310px);
+}
+.tc-chart .chart[data-zoomed='true'] {
+  cursor: grab;
+}
+.tc-chart .chart[data-zoomed='true']:active {
+  cursor: grabbing;
+}
+.tc-chart .tooltip {
+  width: 212px;
+  min-width: 0;
+  padding: 10px;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+.tc-chart .tooltip div {
+  font-size: 13px;
+}
+/* Blur happens between pointer down and click. Never move the next target. */
+.tc-hint {
+  display: none;
+  position: absolute;
+  z-index: 2;
+  pointer-events: none;
+  inset-inline: 0;
+  margin-top: 6px;
+  padding: 6px 10px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--panel);
+  color: var(--sub);
+  font-size: 12px;
+  line-height: 1.5;
+}
+.chart:has(svg:focus-visible) + .tc-hint {
+  display: block;
+}
+.tc-chart .chart svg:focus-visible,
+.ohlcv svg:focus-visible {
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+.tc-touch {
+  display: none;
+}
+@media (pointer: coarse) {
+  .tc-touch {
+    display: block;
+    color: var(--muted);
+    font-size: 11px;
+    margin-top: 6px;
+  }
+  .tc-tags button,
+  .tc-head .legend button {
+    min-height: 36px;
+  }
+  .tc-options label {
+    min-height: 44px;
+  }
+}
+.tc-caption {
+  justify-content: space-between;
+  gap: 6px;
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 11px;
+}
+.tc-sources {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  margin-left: auto;
+}
+.tc-embed .chart {
+  height: clamp(136px, 55dvh, 360px);
+}
+.tc-full.panel {
+  width: 100vw;
+  height: 100dvh;
+  max-height: none;
+  max-width: none;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+}
+.tc-full .tc-chart,
+.tc-chart:fullscreen {
+  background: var(--panel);
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: clamp(12px, 2vw, 32px);
+}
+.tc-full .chart,
+.tc-chart:fullscreen .chart {
+  flex: 1 0 170px;
+}
+.tc-picker.panel {
+  width: min(360px, 94vw);
+}
+.tc-picker > div {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 16px;
+  max-height: 88dvh;
+  font-size: 13px;
+  color: var(--sub);
+}
+.tc-picker .search {
+  flex-shrink: 0;
+}
+.tc-picker input[type='search'] {
+  min-width: 0;
+  width: 100%;
+  font-size: 16px;
+}
+.tc-options {
+  height: min(320px, 48dvh);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-color: var(--line) transparent;
+}
+.tc-options label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 40px;
+  padding: 0 6px;
+  border-radius: 6px;
+  cursor: pointer;
+  color: var(--ink);
+}
+.tc-options input {
+  accent-color: var(--accent);
+  width: 16px;
+  height: 16px;
+  margin: 0;
+}
+.tc-options label:hover,
+.tc-options label:focus-within,
+.tc-options label:has(:checked) {
+  background: var(--raised);
+}
+.tc-options label:has(:disabled) {
+  opacity: 0.55;
+  cursor: default;
+}
+.tc-options span {
+  margin-left: auto;
+  color: var(--sub);
+}
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes tc-appear {
+    from { opacity: 0; }
+  }
+  .tc-tags button,
+  .ohlcv svg > g {
+    animation: tc-appear .16s ease-out;
+  }
+  .tc-options label {
+    transition: background-color .14s;
+  }
+  .tc-tags .lucide {
+    transition: transform .14s;
+  }
+  .tc-tags button:is(:hover, :focus-visible) .lucide {
+    transform: scale(1.2);
+  }
+}
+@container (max-width: 570px) {
+  .tc-tools {
+    flex: 1 0 100%;
+    justify-content: space-between;
+  }
+  .tc-tools .icon {
+    width: clamp(32px, 13cqi, 42px);
+    height: 40px;
+  }
+  .tc-add {
+    height: 38px;
+    padding-inline: 6px;
+  }
+  .tc-head .legend {
+    font-size: 12px;
+    gap: 0 13px;
+  }
+  .tc-head .legend b {
+    font-size: 16px;
+  }
+  .tc-head .legend :is(button, span) {
+    gap: 5px;
+  }
+  .tc-head .legend i {
+    width: 12px;
+  }
+  .tc-head .legend .lucide {
+    width: 12px;
+  }
+  .tc-chart .chart text { font-size: 11px; }
+  .tc-chart:not(.tc-embed) .chart { height: 194px; }
+}
+@container (width < 425px) {
+  .tc-chart .tooltip {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    gap: 5px 10px;
+    padding: 8px;
+  }
+  .tc-chart .tooltip span {
+    flex-basis: 100%;
+  }
+  .tc-chart .tooltip div {
+    margin-top: 0;
+    font-size: 11px;
+    gap: 4px;
+  }
+}
+@container (max-width: 285px) {
+  .tc-add .lucide {
+    display: none;
+  }
+  .tc-tools .icon {
+    width: min(34px, 13cqi);
+  }
+}

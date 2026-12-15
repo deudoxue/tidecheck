@@ -1,0 +1,127 @@
+.intel .finding-basis {
+  display: block;
+  margin-top: 6px;
+  overflow-wrap: anywhere;
+}
+.intel .finding-basis strong {
+  font-weight: 550;
+  color: var(--sub);
+}
+.intel .finding-basis[data-warning] strong,
+.intel .retrieval[data-warning] {
+  color: var(--benchmark);
+}
+.regime-history {
+  margin: 5px 0 22px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--line);
+}
+.regime-history h3,
+.regime-history summary {
+  margin: 16px 0 5px;
+  font-size: 13px;
+  font-weight: 600;
+}
+.regime-history summary {
+  cursor: pointer;
+  color: var(--accent);
+  padding: 6px 0;
+  width: fit-content;
+}
+.regime-history strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+.regime-history table {
+  margin: 12px 0;
+}
+.regime-history tr :is(th, td) {
+  height: 35px;
+}
+.regime-history th i {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  margin-right: 8px;
+  border-radius: 2px;
+}
+.regime-history i.rally {
+  background: var(--green);
+}
+.regime-history i.concentrated {
+  background: var(--benchmark);
+}
+.regime-history i.decline {
+  background: var(--red);
+}
+.regime-history i.mixed {
+  background: var(--muted);
+}
+.regime-history i.gap {
+  background: repeating-linear-gradient(-45deg, var(--line) 0 2px, transparent 2px 4px);
+}
+.regime-timeline {
+  margin-top: 14px;
+}
+.regime-timeline .between {
+  gap: 3px 10px;
+}
+.regime-timeline h3 {
+  margin: 0;
+}
+.regime-timeline p {
+  margin-top: 3px;
+  color: var(--sub);
+}
+.regime-jump {
+  display: flex;
+  gap: 14px;
+}
+.regime-jump button {
+  min-height: 32px;
+  font-size: 12px;
+  color: var(--accent);
+}
+.regime-track {
+  position: relative;
+  padding: 10px 7px;
+}
+.regime-track div {
+  display: flex;
+  height: 22px;
+  overflow: hidden;
+  border-radius: 3px;
+}
+.regime-track i {
+  flex: 1;
+}
+.regime-track input {
+  appearance: none;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  background: transparent;
+  margin: 0;
+  cursor: ew-resize;
+}
+.regime-track input::-webkit-slider-thumb {
+  appearance: none;
+  width: 14px;
+  height: 32px;
+  background: var(--panel);
+  border: 2px solid var(--ink);
+  border-radius: 4px;
+}
+.regime-track input::-moz-range-thumb {
+  width: 10px;
+  height: 28px;
+  background: var(--panel);
+  border: 2px solid var(--ink);
+  border-radius: 4px;
+}
+@media (max-width: 440px) {
+  .regime-timeline small:nth-child(2) {
+    display: none;
+  }
+}
