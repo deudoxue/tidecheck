@@ -6,7 +6,7 @@ Built from scratch for **Long Tail: Analytics, Data & Media** (Dec 2026). Read-o
 
 > **Live App:** `<!-- TODO -->` · **Guided Tour (`/?tour=1`):** `<!-- TODO -->` · **Demo Video (2m 38s):** `<!-- TODO -->`
 
-![Seven-day Solana basket vs SOL, market breadth by reserves, and single-token influence](screenshots/overview.png)
+![Seven-day Solana basket vs SOL, market breadth by reserves, and single-token influence](screenshots/overview.webp)
 
 ## What it does
 
@@ -43,17 +43,9 @@ npm run judge   # Builds and opens the guided reviewer tour at /?tour=1 (no API 
 
 ## Product views & CLI export
 
-**Rally fragility, historical breadth percentile, and daily movers:**
-
-![Rally fragility, historical breadth and changes over two matched 24-hour windows](screenshots/research.png)
-
-**Solana DEX OHLCV, global vs. DEX spread, and pool reserves (Jupiter):**
-
-![Jupiter detail with Solana DEX candles, trading volume and token reserves](screenshots/pool.png)
-
-**Research Studio — X card (1200 × 630), live embed, and newsletter drafts:**
-
-![Research Studio with source attribution and X card](screenshots/report.png)
+| Fragility & historical breadth | Solana DEX candles & reserves | Research Studio & X card |
+| :---: | :---: | :---: |
+| ![Rally fragility, historical breadth and changes over two matched 24-hour windows](screenshots/research.webp) | ![Jupiter detail with Solana DEX candles, trading volume and token reserves](screenshots/pool.webp) | ![Research Studio with source attribution and X card](screenshots/report.webp) |
 
 Generate the same brief headlessly for scheduled newsletters:
 
