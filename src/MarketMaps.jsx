@@ -1,5 +1,4 @@
 import { useMemo, useState } from 'preact/compat'
-import { ChevronRight } from 'lucide-preact'
 import { compact, pct, rate, stamp, usd } from './analytics.js'
 import { pp } from './intelligence.js'
 import { Coin } from './Coin.jsx'
@@ -34,7 +33,7 @@ function Sectors({ rows, benchmark, onSector }) {
       <div className="map-sectors">
         {groups.map((group) => (
           <button key={group.sector} style={heat(group.change, limit)} onClick={() => onSector(group.sector)}>
-            <span><strong>{group.sector}</strong><ChevronRight aria-hidden="true" /></span>
+            <span><strong>{group.sector}</strong></span>
             <b>{pct(group.change)}</b>
             <span>{pp(group.change - benchmark)} vs SOL</span>
             <span className="map-participation"><span style={{ width: percent(100 * group.wins / group.total) }} /></span>
