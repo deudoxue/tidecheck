@@ -6,7 +6,7 @@ When a basket of Solana tokens outperforms SOL, is the rally broad or driven by 
 
 Built from scratch for **Long Tail: Analytics, Data & Media** (December 2026). Read-only — no wallet connection or trading permissions required.
 
-**Live App:** [tidecheck-production.up.railway.app](https://tidecheck-production.up.railway.app/) · **Guided Tour:** [`/?tour=1`](https://tidecheck-production.up.railway.app/?tour=1) · **Live Embed:** [`/?embed=1`](https://tidecheck-production.up.railway.app/?embed=1)
+**Live App:** [tidecheck-production.up.railway.app](https://tidecheck-production.up.railway.app/) · **Demo Video:** [Watch on X](https://x.com/pseudoxue/status/2132766170260574275) · **Guided Tour:** [`/?tour=1`](https://tidecheck-production.up.railway.app/?tour=1) · **Live Embed:** [`/?embed=1`](https://tidecheck-production.up.railway.app/?embed=1)
 
 ![Tidecheck overview — seven-day Solana basket vs SOL, market breadth by reserves, and single-token influence](screenshots/overview.webp)
 
