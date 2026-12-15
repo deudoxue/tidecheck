@@ -15,7 +15,7 @@ import { pageMetadata, socialCard } from './lib/social.js'
 
 const env = process.env
 const port = Number(env.PORT ?? 3000)
-const host = env.HOST || (env.RAILWAY_ENVIRONMENT_ID ? '0.0.0.0' : '127.0.0.1')
+const host = env.HOST || (env.RAILWAY_ENVIRONMENT_ID ? '::' : '127.0.0.1')
 const origin = env.TIDECHECK_ORIGIN || (env.RAILWAY_PUBLIC_DOMAIN ? `https://${env.RAILWAY_PUBLIC_DOMAIN}` : undefined)
 const proxy = env.TIDECHECK_PROXY || (env.RAILWAY_ENVIRONMENT_ID && origin?.startsWith('https://') ? 'private' : undefined)
 if (origin && (URL.parse(origin)?.origin !== origin || !/^https?:\/\//.test(origin)))
@@ -144,7 +144,7 @@ function report() {
   console.log(JSON.stringify({ service: 'tidecheck', http: runtime.summary(), analyst: ledger.stats(), streams: routes.get('/api/stream').streamStats() }))
 }
 server.listen(port, host, () => {
-  console.log(`Tidecheck ready: ${origin || `${tls ? 'https' : 'http'}://${host}:${server.address().port}`}`)
+  console.log(`Tidecheck ready: ${origin || `${tls ? 'https' : 'http'}://${host}:${server.address().port}`} (${host}:${server.address().port})`)
   ledger.poll().then(() => {
     report()
     server.once('close', startWarming())
